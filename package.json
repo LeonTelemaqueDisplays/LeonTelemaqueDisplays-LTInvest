@@ -1,0 +1,36 @@
+{
+  "name": "aistockdashboard",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "postinstall": "prisma generate",
+    "prisma:generate": "prisma generate",
+    "prisma:migrate": "prisma db push",
+    "prisma:studio": "prisma studio",
+    "seed": "node --experimental-strip-types ./scripts/seed.mjs || node ./scripts/seed.mjs",
+    "db:reset": "prisma db push --force-reset && npm run seed",
+    "health": "node ./scripts/health.mjs"
+  },
+  "dependencies": {
+    "@prisma/client": "^6.16.2",
+    "apexcharts": "^5.3.5",
+    "next": "latest",
+    "openai": "^5.20.2",
+    "react": "latest",
+    "react-apexcharts": "^1.7.0",
+    "react-dom": "latest"
+  },
+  "devDependencies": {
+    "@types/node": "24.3.3",
+    "@types/react": "^19.1.13",
+    "@types/react-dom": "^19.1.9",
+    "eslint": "latest",
+    "eslint-config-next": "latest",
+    "prisma": "^6.16.2",
+    "typescript": "latest"
+  }
+}
